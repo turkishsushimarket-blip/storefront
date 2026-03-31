@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "About",
+    "privacy": "Privacy",
+    "legal": "Legal"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "go_to_menu": "Go to menu",
+    "total": "Total",
+    "checkout": "Checkout",
+    "per_piece": "each",
+    "remove": "remove",
+    "add_to_cart": "Add to cart",
+    "added": "Added"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contacts": "Contacts",
+    "name_placeholder": "Your name *",
+    "phone_placeholder": "+90 500 000 00 00 *",
+    "address": "Delivery address",
+    "tap_map": "Tap the map or use \"My location\"",
+    "locating": "Locating...",
+    "my_location": "My location",
+    "determining": "Getting address...",
+    "delivery_free": "Free delivery",
+    "out_of_zone": "This address is outside the delivery zone. Please choose another point.",
+    "zone_hint": "Please select an address in the delivery zone",
+    "building": "Building / Apart. *",
+    "apartment": "Apt No",
+    "block": "Block (A, B...)",
+    "door_code": "Door code",
+    "delivery_time": "Delivery time",
+    "asap": "As soon as possible",
+    "payment": "Payment",
+    "cash": "Cash",
+    "card": "Card",
+    "comment_placeholder": "Order notes",
+    "order_button": "Order · ₺{total}",
+    "sending": "Sending...",
+    "order_button_prefix": "Order"
+  },
+  "success": {
+    "title": "Order placed",
+    "message": "We will contact you to confirm.",
+    "order_number": "Order #: {id}",
+    "whatsapp": "Send via WhatsApp",
+    "back_to_menu": "Back to menu"
+  },
+  "footer": {
+    "about": "About",
+    "privacy": "Privacy",
+    "legal": "Legal"
+  },
+  "info": {
+    "hours": "11:00 — 23:00",
+    "min_order": "Min. order: ₺600",
+    "whatsapp_only": "WhatsApp — text only",
+    "delivery_only": "Delivery only"
+  },
+  "categories": {
+    "Rolls": "Rolls",
+    "Drinks": "Drinks",
+    "Hot Rolls": "Hot Rolls",
+    "Pizza": "Pizza",
+    "WOK": "WOK",
+    "Tempura": "Tempura",
+    "Luxe Rolls": "Luxe Rolls",
+    "Salads and Poke": "Salads and Poke",
+    "Soups": "Soups"
+  }
+}

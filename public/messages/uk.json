@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "Про нас",
+    "privacy": "Конфіденційність",
+    "legal": "Юр. інформація"
+  },
+  "cart": {
+    "title": "Кошик",
+    "empty": "Кошик порожній",
+    "go_to_menu": "До меню",
+    "total": "Разом",
+    "checkout": "Оформити замовлення",
+    "per_piece": "за шт",
+    "remove": "видалити",
+    "add_to_cart": "До кошика",
+    "added": "Додано"
+  },
+  "checkout": {
+    "title": "Оформлення",
+    "contacts": "Контакти",
+    "name_placeholder": "Ваше ім'я *",
+    "phone_placeholder": "+90 500 000 00 00 *",
+    "address": "Адреса доставки",
+    "tap_map": "Натисніть на карту або кнопку \"Моє місце\"",
+    "locating": "Шукаємо...",
+    "my_location": "Моє місце",
+    "determining": "Визначаємо адресу...",
+    "delivery_free": "Доставка безкоштовна",
+    "out_of_zone": "Ця адреса поза зоною доставки. Виберіть іншу точку.",
+    "zone_hint": "Вкажіть адресу в зоні доставки",
+    "building": "Назва будинку / Apart. *",
+    "apartment": "Daire No",
+    "block": "Blok (A, B...)",
+    "door_code": "Kapı kodu",
+    "delivery_time": "Час доставки",
+    "asap": "Якомога швидше",
+    "payment": "Оплата",
+    "cash": "Готівка",
+    "card": "Картка",
+    "comment_placeholder": "Коментар до замовлення",
+    "order_button": "Замовити · ₺{total}",
+    "sending": "Надсилаємо...",
+    "order_button_prefix": "Замовити"
+  },
+  "success": {
+    "title": "Замовлення прийнято",
+    "message": "Ми зв'яжемося з вами для підтвердження.",
+    "order_number": "№ замовлення: {id}",
+    "whatsapp": "Надіслати у WhatsApp",
+    "back_to_menu": "Повернутися до меню"
+  },
+  "footer": {
+    "about": "Про нас",
+    "privacy": "Конфіденційність",
+    "legal": "Юр. інформація"
+  },
+  "info": {
+    "hours": "11:00 — 23:00",
+    "min_order": "Мін. замовлення: ₺600",
+    "whatsapp_only": "WhatsApp — лише текст",
+    "delivery_only": "Тільки доставка"
+  },
+  "categories": {
+    "Rolls": "Роли",
+    "Drinks": "Напої",
+    "Hot Rolls": "Гарячі роли",
+    "Pizza": "Піца",
+    "WOK": "ВОК",
+    "Tempura": "Темпура",
+    "Luxe Rolls": "Люкс роли",
+    "Salads and Poke": "Салати та Поке",
+    "Soups": "Супи"
+  }
+}

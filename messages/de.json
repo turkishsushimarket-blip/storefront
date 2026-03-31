@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "Über uns",
+    "privacy": "Datenschutz",
+    "legal": "Impressum"
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "empty": "Ihr Warenkorb ist leer",
+    "go_to_menu": "Zur Speisekarte",
+    "total": "Gesamt",
+    "checkout": "Bestellen",
+    "per_piece": "je Stück",
+    "remove": "entfernen",
+    "add_to_cart": "In den Warenkorb",
+    "added": "Hinzugefügt"
+  },
+  "checkout": {
+    "title": "Bestellung",
+    "contacts": "Kontakt",
+    "name_placeholder": "Ihr Name *",
+    "phone_placeholder": "+90 500 000 00 00 *",
+    "address": "Lieferadresse",
+    "tap_map": "Tippen Sie auf die Karte oder nutzen Sie \"Mein Standort\"",
+    "locating": "Suche...",
+    "my_location": "Mein Standort",
+    "determining": "Adresse wird ermittelt...",
+    "delivery_free": "Kostenlose Lieferung",
+    "out_of_zone": "Diese Adresse liegt außerhalb der Lieferzone. Bitte wählen Sie einen anderen Punkt.",
+    "zone_hint": "Bitte wählen Sie eine Adresse in der Lieferzone",
+    "building": "Gebäude / Apart. *",
+    "apartment": "Wohnung Nr.",
+    "block": "Block (A, B...)",
+    "door_code": "Türcode",
+    "delivery_time": "Lieferzeit",
+    "asap": "So schnell wie möglich",
+    "payment": "Zahlung",
+    "cash": "Bar",
+    "card": "Karte",
+    "comment_placeholder": "Bestellnotiz",
+    "order_button": "Bestellen · ₺{total}",
+    "sending": "Wird gesendet...",
+    "order_button_prefix": "Bestellen"
+  },
+  "success": {
+    "title": "Bestellung aufgegeben",
+    "message": "Wir werden Sie zur Bestätigung kontaktieren.",
+    "order_number": "Bestellnr.: {id}",
+    "whatsapp": "Per WhatsApp senden",
+    "back_to_menu": "Zurück zur Speisekarte"
+  },
+  "footer": {
+    "about": "Über uns",
+    "privacy": "Datenschutz",
+    "legal": "Impressum"
+  },
+  "info": {
+    "hours": "11:00 — 23:00",
+    "min_order": "Mindestbestellung: ₺600",
+    "whatsapp_only": "WhatsApp — nur Text",
+    "delivery_only": "Nur Lieferung"
+  },
+  "categories": {
+    "Rolls": "Rollen",
+    "Drinks": "Getränke",
+    "Hot Rolls": "Warme Rollen",
+    "Pizza": "Pizza",
+    "WOK": "WOK",
+    "Tempura": "Tempura",
+    "Luxe Rolls": "Luxus Rollen",
+    "Salads and Poke": "Salate und Poke",
+    "Soups": "Suppen"
+  }
+}

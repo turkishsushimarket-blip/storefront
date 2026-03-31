@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "Hakkımızda",
+    "privacy": "Gizlilik",
+    "legal": "Yasal bilgi"
+  },
+  "cart": {
+    "title": "Sepet",
+    "empty": "Sepetiniz boş",
+    "go_to_menu": "Menüye git",
+    "total": "Toplam",
+    "checkout": "Sipariş ver",
+    "per_piece": "adet",
+    "remove": "sil",
+    "add_to_cart": "Sepete ekle",
+    "added": "Eklendi"
+  },
+  "checkout": {
+    "title": "Sipariş",
+    "contacts": "İletişim",
+    "name_placeholder": "Adınız *",
+    "phone_placeholder": "+90 500 000 00 00 *",
+    "address": "Teslimat adresi",
+    "tap_map": "Haritaya dokunun veya \"Konumum\" düğmesini kullanın",
+    "locating": "Aranıyor...",
+    "my_location": "Konumum",
+    "determining": "Adres alınıyor...",
+    "delivery_free": "Ücretsiz teslimat",
+    "out_of_zone": "Bu adres teslimat bölgesi dışında. Lütfen başka bir nokta seçin.",
+    "zone_hint": "Lütfen teslimat bölgesinde bir adres seçin",
+    "building": "Bina adı / Apart. *",
+    "apartment": "Daire No",
+    "block": "Blok (A, B...)",
+    "door_code": "Kapı kodu",
+    "delivery_time": "Teslimat zamanı",
+    "asap": "En kısa sürede",
+    "payment": "Ödeme",
+    "cash": "Nakit",
+    "card": "Kart",
+    "comment_placeholder": "Sipariş notu",
+    "order_button": "Sipariş ver · ₺{total}",
+    "sending": "Gönderiliyor...",
+    "order_button_prefix": "Sipariş ver"
+  },
+  "success": {
+    "title": "Sipariş alındı",
+    "message": "Onay için sizinle iletişime geçeceğiz.",
+    "order_number": "Sipariş No: {id}",
+    "whatsapp": "WhatsApp'a gönder",
+    "back_to_menu": "Menüye dön"
+  },
+  "footer": {
+    "about": "Hakkımızda",
+    "privacy": "Gizlilik",
+    "legal": "Yasal"
+  },
+  "info": {
+    "hours": "11:00 — 23:00",
+    "min_order": "Min. sipariş: ₺600",
+    "whatsapp_only": "WhatsApp — yalnızca mesaj",
+    "delivery_only": "Yalnızca teslimat"
+  },
+  "categories": {
+    "Rolls": "Roller",
+    "Drinks": "İçecekler",
+    "Hot Rolls": "Sıcak Roller",
+    "Pizza": "Pizza",
+    "WOK": "WOK",
+    "Tempura": "Tempura",
+    "Luxe Rolls": "Lüks Roller",
+    "Salads and Poke": "Salatalar ve Poke",
+    "Soups": "Çorbalar"
+  }
+}

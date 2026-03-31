@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "О компании",
+    "privacy": "Конфиденциальность",
+    "legal": "Юр. информация"
+  },
+  "cart": {
+    "title": "Корзина",
+    "empty": "Корзина пуста",
+    "go_to_menu": "Перейти к меню",
+    "total": "Итого",
+    "checkout": "Оформить заказ",
+    "per_piece": "за шт",
+    "remove": "удалить",
+    "add_to_cart": "В корзину",
+    "added": "Добавлено"
+  },
+  "checkout": {
+    "title": "Оформление",
+    "contacts": "Контакты",
+    "name_placeholder": "Ваше имя *",
+    "phone_placeholder": "+90 500 000 00 00 *",
+    "address": "Адрес доставки",
+    "tap_map": "Нажмите на карту или кнопку \"Моё место\"",
+    "locating": "Ищем...",
+    "my_location": "Моё место",
+    "determining": "Определяем адрес...",
+    "delivery_free": "Доставка бесплатная",
+    "out_of_zone": "Этот адрес вне зоны доставки. Выберите другую точку.",
+    "zone_hint": "Укажите адрес в зоне доставки",
+    "building": "Bina adı / Apart. *",
+    "apartment": "Daire No",
+    "block": "Blok (A, B...)",
+    "door_code": "Kapı kodu",
+    "delivery_time": "Время доставки",
+    "asap": "Как можно скорее",
+    "payment": "Оплата",
+    "cash": "Наличные",
+    "card": "Карта",
+    "comment_placeholder": "Комментарий / Sipariş notu",
+    "order_button": "Заказать · ₺{total}",
+    "sending": "Отправляем...",
+    "order_button_prefix": "Заказать"
+  },
+  "success": {
+    "title": "Заказ принят",
+    "message": "Мы свяжемся с вами для подтверждения.",
+    "order_number": "№ заказа: {id}",
+    "whatsapp": "Отправить в WhatsApp",
+    "back_to_menu": "Вернуться в меню"
+  },
+  "footer": {
+    "about": "О компании",
+    "privacy": "Конфиденциальность",
+    "legal": "Юр. информация"
+  },
+  "info": {
+    "hours": "11:00 — 23:00",
+    "min_order": "Минимальный заказ: ₺600",
+    "whatsapp_only": "WhatsApp — только текст",
+    "delivery_only": "Только доставка"
+  },
+  "categories": {
+    "Rolls": "Роллы",
+    "Drinks": "Напитки",
+    "Hot Rolls": "Горячие роллы",
+    "Pizza": "Пицца",
+    "WOK": "ВОК",
+    "Tempura": "Темпура",
+    "Luxe Rolls": "Люкс роллы",
+    "Salads and Poke": "Салаты и Поке",
+    "Soups": "Супы"
+  }
+}

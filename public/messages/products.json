@@ -1,0 +1,1132 @@
+{
+  "en": {
+    "baked-eel-roll": {
+      "title": "Baked Eel Roll",
+      "description": "Tender eel, crisp fresh cucumber, sushi rice, nori seaweed"
+    },
+    "baked-roll-with-crab": {
+      "title": "Baked Crab Roll",
+      "description": "Imitation crab, sushi rice, nori seaweed"
+    },
+    "baked-shrimp-roll": {
+      "title": "Baked Shrimp Roll",
+      "description": "Succulent shrimp, creamy cheese, sushi rice, nori seaweed"
+    },
+    "baked-tuna-roll": {
+      "title": "Baked Tuna Roll",
+      "description": "Premium tuna, cream cheese, fresh cucumber, sushi rice, nori, wrapped in delicate tuna shavings"
+    },
+    "baked-with-salmon": {
+      "title": "Baked Salmon Roll",
+      "description": "Lightly salted salmon, sushi rice, nori seaweed"
+    },
+    "black-matters": {
+      "title": "Black Matters Roll",
+      "description": "Lightly salted salmon, shrimp, imitation crab, cream cheese, tobiko caviar, sushi rice, nori"
+    },
+    "caesar-salad-with-chicken": {
+      "title": "Caesar Salad with Chicken",
+      "description": "Marinated chicken breast, romaine lettuce, cherry tomatoes, boiled egg, Caesar dressing, crispy croutons"
+    },
+    "caesar-salad-with-salmon": {
+      "title": "Caesar Salad with Salmon",
+      "description": "Fresh salmon, romaine lettuce, cherry tomatoes, boiled egg, Caesar dressing, crispy croutons"
+    },
+    "caesar-salad-with-shrimps": {
+      "title": "Caesar Salad with Shrimp",
+      "description": "Tender shrimp, romaine lettuce, cherry tomatoes, boiled egg, Caesar dressing, crispy croutons"
+    },
+    "california": {
+      "title": "California Roll",
+      "description": "Tobiko caviar, imitation crab, cucumber, cream cheese, sushi rice, nori"
+    },
+    "california-lux": {
+      "title": "California Deluxe",
+      "description": "Masago roe, shrimp, cream cheese, cucumber, sushi rice, nori"
+    },
+    "california-premium": {
+      "title": "California Premium",
+      "description": "Lightly salted salmon, cream cheese, masago caviar, avocado, sushi rice, nori"
+    },
+    "cheesy-chicken": {
+      "title": "Cheesy Chicken Pizza",
+      "description": "Chicken breast, fresh tomatoes, cheese sauce, mozzarella"
+    },
+    "chicken": {
+      "title": "Chicken Wok Noodles",
+      "description": "Chicken, carrots, bell peppers, napa cabbage, green onions, cilantro, sesame seeds, wok seasoning, wheat noodles, garlic-ginger oil"
+    },
+    "chicken-bowl": {
+      "title": "Teriyaki Chicken Bowl",
+      "description": "Chicken in teriyaki sauce, rice in cheese sauce, cherry tomatoes, fresh cucumber, arugula, garnished with sesame and nori flakes"
+    },
+    "chicken-ramen": {
+      "title": "Chicken Ramen",
+      "description": "Rich ramen broth, udon noodles, zucchini, spinach, green onions, poached egg, ginger, carrots, beans, tender chicken thigh"
+    },
+    "chiken-roll": {
+      "title": "Chicken Roll",
+      "description": "Smoked chicken breast, tomato, bell pepper, spicy sauce, sushi rice, nori, white sesame coating"
+    },
+    "four-cheese": {
+      "title": "Four Cheese Pizza",
+      "description": "Blue cheese, feta, cheddar, mozzarella, cream base"
+    },
+    "friyed-chicken-roll": {
+      "title": "Fried Chicken Roll",
+      "description": "Crispy fried chicken, cucumber, cream cheese, sushi rice, sweet chili sauce"
+    },
+    "grilled-salmon-bowl": {
+      "title": "Grilled Salmon Bowl",
+      "description": "Napa cabbage, radish, fresh cucumber, cherry tomatoes, grilled salmon, sunflower oil, black pepper sauce, rice"
+    },
+    "hawaiian": {
+      "title": "Hawaiian Pizza",
+      "description": "Chicken breast, sweet pineapple, mozzarella, pizza sauce"
+    },
+    "kappa-maki": {
+      "title": "Cucumber Maki",
+      "description": "Fresh cucumber, sesame, sushi rice, nori"
+    },
+    "maki-with-avocado": {
+      "title": "Avocado Maki",
+      "description": "Creamy avocado, sesame, sushi rice, nori, sesame sauce"
+    },
+    "maki-with-avocado-and-salmon": {
+      "title": "Salmon Avocado Maki",
+      "description": "Avocado, salmon, sesame, sushi rice, nori"
+    },
+    "maki-with-shrimp": {
+      "title": "Shrimp Maki",
+      "description": "Tender shrimp, cream cheese, sushi rice, nori"
+    },
+    "margarita": {
+      "title": "Margherita Pizza",
+      "description": "Fresh mozzarella, tomato sauce, aromatic herbs"
+    },
+    "mars-tuna-salmon-roll": {
+      "title": "Mars Tuna-Salmon Roll",
+      "description": "Lightly salted salmon, imitation crab, cream cheese, spicy sauce, masago caviar, nori, rice wrapped in tuna shavings"
+    },
+    "pepperoni": {
+      "title": "Pepperoni Pizza",
+      "description": "Spicy pepperoni sausage, mozzarella, tomato sauce"
+    },
+    "philadelphia": {
+      "title": "Philadelphia Roll",
+      "description": "Fresh salmon, cream cheese, sushi rice, nori"
+    },
+    "philadelphia-inside": {
+      "title": "Philadelphia Inside-Out",
+      "description": "Lightly salted salmon, cream cheese, green onions, sushi rice, nori"
+    },
+    "philadelphia-lux": {
+      "title": "Philadelphia Deluxe",
+      "description": "Lightly salted salmon, masago roe, cucumber, cream cheese, sushi rice, nori"
+    },
+    "philadelphia-lux-with-avocado": {
+      "title": "Philadelphia Deluxe with Avocado",
+      "description": "Lightly salted salmon, masago roe, avocado, cream cheese, sushi rice, nori"
+    },
+    "philadelphia-lux-with-avokado": {
+      "title": "Philadelphia Deluxe with Avocado",
+      "description": "Fresh salmon, tobiko caviar, avocado, cream cheese, sushi rice, nori"
+    },
+    "philadelphia-tempura": {
+      "title": "Philadelphia Tempura",
+      "description": "Lightly salted salmon, cream cheese, sushi rice, nori, crispy panko coating"
+    },
+    "philadelphia-with-caviar": {
+      "title": "Philadelphia with Caviar",
+      "description": "Lightly salted salmon, cream cheese, premium salmon caviar, sushi rice, nori"
+    },
+    "philadelphia-with-cucumber": {
+      "title": "Philadelphia with Cucumber",
+      "description": "Fresh salmon, cream cheese, cucumber, sushi rice, nori"
+    },
+    "ramen-lite": {
+      "title": "Light Ramen",
+      "description": "Clear chicken broth, tender chicken thigh, ramen noodles, carrots, spinach, poached egg, green onions"
+    },
+    "roll-with-eel": {
+      "title": "Eel Roll",
+      "description": "Grilled eel, cream cheese, takuan radish, unagi sauce, sesame seeds, sushi rice, nori"
+    },
+    "roll-with-shrimp-and-cucumber": {
+      "title": "Shrimp Cucumber Roll",
+      "description": "Shrimp, masago roe, cream cheese, cucumber, sushi rice, nori"
+    },
+    "roll-with-teriyaki-salmon": {
+      "title": "Teriyaki Salmon Roll",
+      "description": "Teriyaki glazed salmon, cream cheese, cucumber, sesame, sushi rice, nori"
+    },
+    "roll-with-turkey": {
+      "title": "Turkey Roll",
+      "description": "Sliced turkey, cream cheese, cucumber, sesame, sushi rice, nori"
+    },
+    "salmon": {
+      "title": "Salmon Wok Noodles",
+      "description": "Carrots, lightly salted salmon, bell peppers, napa cabbage, green onions, cilantro, sesame, wok seasoning, wheat noodles, garlic-ginger oil"
+    },
+    "salmon-bowl": {
+      "title": "Salmon Bowl",
+      "description": "Lightly salted salmon, rice in cream sauce with masago caviar, avocado, fresh cucumber, corn, ginger, sesame sauce, garnished with sesame and nori"
+    },
+    "salmon-cucumber-cream": {
+      "title": "Salmon Cucumber Cream Tempura",
+      "description": "Lightly salted salmon, cream cheese, fresh cucumber, sushi rice, nori, crispy panko coating"
+    },
+    "seaweed-salad": {
+      "title": "Seaweed Salad",
+      "description": "Fresh seaweed with sesame dressing"
+    },
+    "shrimp": {
+      "title": "Shrimp Wok Noodles",
+      "description": "Shrimp, carrots, bell pepper, napa cabbage, green onion, cilantro, sesame, wok seasoning, udon noodles, garlic-ginger oil"
+    },
+    "shrimp-bowl": {
+      "title": "Shrimp Bowl",
+      "description": "Napa cabbage, fresh cucumber, cherry tomatoes, boiled egg, cilantro, shrimp, sunflower oil, chili sauce"
+    },
+    "siake-maki": {
+      "title": "Salmon Maki",
+      "description": "Fresh salmon, sushi rice, nori"
+    },
+    "tempura-chiken": {
+      "title": "Chicken Tempura Roll",
+      "description": "Chicken breast, cream cheese, tomato, fried onions, unagi sauce, sushi rice, nori, panko coating"
+    },
+    "tempura-with-salted-cornishon": {
+      "title": "Tempura with Pickles",
+      "description": "Lightly salted salmon, cream cheese, gherkins, sushi rice, nori, panko coating"
+    },
+    "tom-yum": {
+      "title": "Tom Yum",
+      "description": "Spicy tom yum broth, fresh mushrooms, shrimp, cherry tomatoes, mussels, squid, cilantro, rice"
+    },
+    "tuna-tempura": {
+      "title": "Tuna Tempura Roll",
+      "description": "Fresh tuna, cream cheese, spicy sauce, sushi rice, nori, crispy panko coating"
+    },
+    "vegetables": {
+      "title": "Vegetable Wok Noodles",
+      "description": "Carrots, bell peppers, napa cabbage, green onions, cilantro, sesame seeds, wok seasoning, udon noodles, garlic-ginger oil"
+    },
+    "vegetables-roll": {
+      "title": "Vegetable Roll",
+      "description": "Fresh cucumber, green onion, bell pepper, sushi rice, nori"
+    },
+    "vegetables-roll-with-ginger": {
+      "title": "Ginger Vegetable Roll",
+      "description": "Fresh cucumber, green onion, bell pepper, ginger, sushi rice, nori"
+    },
+    "warm-salad-with-eggplant": {
+      "title": "Warm Eggplant Salad",
+      "description": "Grilled eggplant, tomatoes, teriyaki sauce, sweet chili sauce, cilantro, sesame seeds"
+    }
+  },
+  "ru": {
+    "baked-eel-roll": {
+      "title": "Запеченный ролл с угрем",
+      "description": "Нежный угорь, свежий огурец, рис, нори"
+    },
+    "baked-roll-with-crab": {
+      "title": "Запеченный ролл с крабом",
+      "description": "Сочное крабовое мясо, рис, нори"
+    },
+    "baked-shrimp-roll": {
+      "title": "Запеченный ролл с креветкой",
+      "description": "Сочные креветки, сливочный сыр, рис, нори"
+    },
+    "baked-tuna-roll": {
+      "title": "Запеченный ролл с тунцом",
+      "description": "Нежный тунец, сливочный сыр, свежий огурец, рис, нори, в стружке тунца"
+    },
+    "baked-with-salmon": {
+      "title": "Запеченный с лососем",
+      "description": "Слабосоленый лосось, рис, нори"
+    },
+    "black-matters": {
+      "title": "Блэк Мэттерс",
+      "description": "Слабосоленый лосось, креветки, крабовое мясо, сливочный сыр, икра тобико, рис, нори"
+    },
+    "caesar-salad-with-chicken": {
+      "title": "Цезарь с курицей",
+      "description": "Маринованная курица, салат романо, черри томаты, куриное яйцо, соус цезарь, гренки"
+    },
+    "caesar-salad-with-salmon": {
+      "title": "Цезарь с лососем",
+      "description": "Нежный лосось, салат романо, черри томаты, куриное яйцо, соус цезарь, гренки"
+    },
+    "caesar-salad-with-shrimps": {
+      "title": "Цезарь с креветками",
+      "description": "Сочные креветки, салат романо, черри томаты, куриное яйцо, соус цезарь, гренки"
+    },
+    "california": {
+      "title": "Калифорния",
+      "description": "Икра тобико, крабовое мясо, огурец, сливочный сыр, рис, нори"
+    },
+    "california-lux": {
+      "title": "Калифорния Люкс",
+      "description": "Икра масаго, сочные креветки, сливочный сыр, огурец, рис, нори"
+    },
+    "california-premium": {
+      "title": "Калифорния Премиум",
+      "description": "Слабосоленый лосось, сливочный сыр, икра масаго, авокадо, рис, нори"
+    },
+    "cheesy-chicken": {
+      "title": "Сырная с курицей",
+      "description": "Куриная грудка, помидоры, сырный соус, сыр моцарелла"
+    },
+    "chicken": {
+      "title": "С курицей",
+      "description": "Сочная курица, морковь, болгарский перец, пекинская капуста, зеленый лук, кинза, белый кунжут, приправа Wok, пшеничная лапша, чесночно-имбирное масло"
+    },
+    "chicken-bowl": {
+      "title": "Куриный боул",
+      "description": "Курица в соусе терияки, рис в сырном соусе, черри томаты, свежий огурец, руккола, украшен кунжутом и стружкой нори"
+    },
+    "chicken-ramen": {
+      "title": "Рамен с курицей",
+      "description": "Бульон рамен, лапша удон, кабачок, шпинат, зеленый лук, яйцо пашот, имбирь, морковь, бобы, куриное бедро"
+    },
+    "chiken-roll": {
+      "title": "Ролл с курицей",
+      "description": "Копченая куриная грудка, помидор, болгарский перец, острый соус, рис, нори, снаружи белый кунжут"
+    },
+    "four-cheese": {
+      "title": "Четыре сыра",
+      "description": "Сыр дор блю, фета, чеддер, моцарелла, сливки"
+    },
+    "friyed-chicken-roll": {
+      "title": "Ролл с жареной курицей",
+      "description": "Хрустящая жареная курица, огурец, сливочный сыр, рис, сладкий чили соус"
+    },
+    "grilled-salmon-bowl": {
+      "title": "Боул с лососем гриль",
+      "description": "Пекинская капуста, редис, свежий огурец, черри томаты, лосось, подсолнечное масло, соус с черным перцем, рис"
+    },
+    "hawaiian": {
+      "title": "Гавайская",
+      "description": "Куриная грудка, ананас, сыр моцарелла, соус для пиццы"
+    },
+    "kappa-maki": {
+      "title": "Каппа маки",
+      "description": "Свежий огурец, кунжут, рис, нори"
+    },
+    "maki-with-avocado": {
+      "title": "Маки с авокадо",
+      "description": "Спелое авокадо, кунжут, рис, нори, кунжутный соус"
+    },
+    "maki-with-avocado-and-salmon": {
+      "title": "Маки с авокадо и лососем",
+      "description": "Авокадо, нежный лосось, кунжут, рис, нори"
+    },
+    "maki-with-shrimp": {
+      "title": "Маки с креветкой",
+      "description": "Сочные креветки, сливочный сыр, рис, нори"
+    },
+    "margarita": {
+      "title": "Маргарита",
+      "description": "Сыр моцарелла, томатный соус, травы"
+    },
+    "mars-tuna-salmon-roll": {
+      "title": "Марс тунец-лосось ролл",
+      "description": "Слабосоленый лосось, крабовое мясо, сливочный сыр, острый соус, икра масаго, нори, рис в стружке тунца"
+    },
+    "pepperoni": {
+      "title": "Пепперони",
+      "description": "Колбаса пепперони, сыр моцарелла, томатный соус"
+    },
+    "philadelphia": {
+      "title": "Филадельфия",
+      "description": "Нежный лосось, сливочный сыр, рис, нори"
+    },
+    "philadelphia-inside": {
+      "title": "Филадельфия инсайд",
+      "description": "Слабосоленый лосось, сливочный сыр, зеленый лук, рис, нори"
+    },
+    "philadelphia-lux": {
+      "title": "Филадельфия Люкс",
+      "description": "Слабосоленый лосось, икра масаго, огурец, сливочный сыр, рис, нори"
+    },
+    "philadelphia-lux-with-avocado": {
+      "title": "Филадельфия Люкс с авокадо",
+      "description": "Слабосоленый лосось, икра масаго, спелое авокадо, сливочный сыр, рис, нори"
+    },
+    "philadelphia-lux-with-avokado": {
+      "title": "Филадельфия Люкс с авокадо",
+      "description": "Лосось, икра тобико, авокадо, сливочный сыр, рис, нори"
+    },
+    "philadelphia-tempura": {
+      "title": "Филадельфия темпура",
+      "description": "Слабосоленый лосось, сливочный сыр, рис, нори, в панировке панко"
+    },
+    "philadelphia-with-caviar": {
+      "title": "Филадельфия с икрой",
+      "description": "Слабосоленый лосось, сливочный сыр, лососевая икра, рис, нори"
+    },
+    "philadelphia-with-cucumber": {
+      "title": "Филадельфия с огурцом",
+      "description": "Лосось, сливочный сыр, свежий огурец, рис, нори"
+    },
+    "ramen-lite": {
+      "title": "Рамен лайт",
+      "description": "Куриный бульон, куриное бедро, лапша рамен, морковь, шпинат, яйцо пашот, зеленый лук"
+    },
+    "roll-with-eel": {
+      "title": "Ролл с угрем",
+      "description": "Нежный угорь, сливочный сыр, такуан, соус унаги, кунжут, рис, нори"
+    },
+    "roll-with-shrimp-and-cucumber": {
+      "title": "Ролл с креветкой и огурцом",
+      "description": "Креветки, икра масаго, сливочный сыр, огурец, рис, нори"
+    },
+    "roll-with-teriyaki-salmon": {
+      "title": "Ролл с лососем терияки",
+      "description": "Лосось терияки, сливочный сыр, огурец, кунжут, рис, нори"
+    },
+    "roll-with-turkey": {
+      "title": "Ролл с индейкой",
+      "description": "Нежная индейка, сливочный сыр, огурец, кунжут, рис, нори"
+    },
+    "salmon": {
+      "title": "С лососем",
+      "description": "Морковь, слабосоленый лосось, болгарский перец, пекинская капуста, зеленый лук, кинза, белый кунжут, приправа Wok, пшеничная лапша, чесночно-имбирное масло"
+    },
+    "salmon-bowl": {
+      "title": "Лососевый боул",
+      "description": "Слабосоленый лосось, рис в сливочном соусе с икрой масаго, авокадо, свежий огурец, кукуруза, имбирь, кунжутный соус, украшен кунжутом и стружкой нори"
+    },
+    "salmon-cucumber-cream": {
+      "title": "Лосось-огурец-крем",
+      "description": "Слабосоленый лосось, сливочный сыр, свежий огурец, рис, нори, в панировке панко"
+    },
+    "seaweed-salad": {
+      "title": "Салат из водорослей",
+      "description": "Морские водоросли, кунжутная заправка"
+    },
+    "shrimp": {
+      "title": "С креветками",
+      "description": "Сочные креветки, морковь, болгарский перец, пекинская капуста, зеленый лук, кинза, белый кунжут, приправа Wok, лапша удон, чесночно-имбирное масло"
+    },
+    "shrimp-bowl": {
+      "title": "Креветочный боул",
+      "description": "Пекинская капуста, свежий огурец, черри томаты, куриное яйцо, кинза, креветки, подсолнечное масло, чили соус"
+    },
+    "siake-maki": {
+      "title": "Сякэ маки",
+      "description": "Нежный лосось, рис, нори"
+    },
+    "tempura-chiken": {
+      "title": "Темпура с курицей",
+      "description": "Куриная грудка, сливочный сыр, помидор, жареный лук, соус унаги, рис, нори, в панировке панко"
+    },
+    "tempura-with-salted-cornishon": {
+      "title": "Темпура с соленым корнишоном",
+      "description": "Слабосоленый лосось, сливочный сыр, корнишоны, рис, нори, в панировке панко"
+    },
+    "tom-yum": {
+      "title": "Том-ям",
+      "description": "Бульон том-ям, свежие грибы, креветки, черри томаты, мидии, кальмар, кинза, рис"
+    },
+    "tuna-tempura": {
+      "title": "Тунец темпура",
+      "description": "Нежный тунец, сливочный сыр, острый соус, рис, нори, панировка панко"
+    },
+    "vegetables": {
+      "title": "Овощной",
+      "description": "Морковь, болгарский перец, пекинская капуста, зеленый лук, кинза, белый кунжут, приправа Wok, лапша удон, чесночно-имбирное масло"
+    },
+    "vegetables-roll": {
+      "title": "Овощной ролл",
+      "description": "Свежий огурец, зеленый лук, болгарский перец, рис, нори"
+    },
+    "vegetables-roll-with-ginger": {
+      "title": "Овощной ролл с имбирем",
+      "description": "Свежий огурец, зеленый лук, болгарский перец, имбирь, рис, нори"
+    },
+    "warm-salad-with-eggplant": {
+      "title": "Теплый салат с баклажанами",
+      "description": "Нежные баклажаны, помидоры, соус терияки, сладкий чили соус, кинза, кунжут"
+    }
+  },
+  "tr": {
+    "baked-eel-roll": {
+      "title": "Fırınlanmış Yılan Balığı Roll",
+      "description": "Yılan balığı, taze salatalık, pirinç, nori"
+    },
+    "baked-roll-with-crab": {
+      "title": "Fırınlanmış Yengeçli Roll",
+      "description": "İmitasyon yengeç, pirinç, nori"
+    },
+    "baked-shrimp-roll": {
+      "title": "Fırınlanmış Karidesli Roll",
+      "description": "Karides, krem peynir, pirinç, nori"
+    },
+    "baked-tuna-roll": {
+      "title": "Fırınlanmış Ton Balığı Roll",
+      "description": "Ton balığı, krem peynir, taze salatalık, pirinç, nori, ton balığı talaşları ile"
+    },
+    "baked-with-salmon": {
+      "title": "Fırınlanmış Somonlu Roll",
+      "description": "Hafif tuzlu somon, pirinç, nori"
+    },
+    "black-matters": {
+      "title": "Black Matters",
+      "description": "Hafif tuzlu somon, karides, imitasyon yengeç, krem peynir, tobiko havyarı, pirinç, nori"
+    },
+    "caesar-salad-with-chicken": {
+      "title": "Tavuklu Caesar Salata",
+      "description": "Marine edilmiş tavuk, Romano salatası, kiraz domates, tavuk yumurtası, Caesar sos, kruton"
+    },
+    "caesar-salad-with-salmon": {
+      "title": "Somonlu Caesar Salata",
+      "description": "Somon, Romano salatası, kiraz domates, tavuk yumurtası, Caesar sos, kruton"
+    },
+    "caesar-salad-with-shrimps": {
+      "title": "Karidesli Caesar Salata",
+      "description": "Karides, Romano salatası, kiraz domates, tavuk yumurtası, Caesar sos, kruton"
+    },
+    "california": {
+      "title": "California",
+      "description": "Tobiko havyarı, yengeç imitasyonu, salatalık, krem peynir, pirinç, nori"
+    },
+    "california-lux": {
+      "title": "California Lux",
+      "description": "Masago havyarı, karides, krem peynir, salatalık, pirinç, nori"
+    },
+    "california-premium": {
+      "title": "California Premium",
+      "description": "Hafif tuzlu somon, krem peynir, Masago havyarı, avokado, pirinç, nori"
+    },
+    "cheesy-chicken": {
+      "title": "Peynirli Tavuk Pizza",
+      "description": "Tavuk göğsü, domates, peynir sosu, mozzarella peyniri"
+    },
+    "chicken": {
+      "title": "Tavuklu Wok",
+      "description": "Tavuk, havuç, biber, Pekin lahanası, yeşil soğan, kişniş, beyaz susam, Wok baharatı, buğday eriştesi, sarımsak-zencefil yağı"
+    },
+    "chicken-bowl": {
+      "title": "Tavuk Bowl",
+      "description": "Teriyaki soslu tavuk, peynir soslu pirinç, kiraz domates, taze salatalık, roka, susam ve nori talaşları ile süslenmiş"
+    },
+    "chicken-ramen": {
+      "title": "Tavuklu Ramen",
+      "description": "Ramen çorbası, udon eriştesi, kabak, ıspanak, yeşil soğan, poşe yumurta, zencefil, havuç, fasulye, tavuk budu"
+    },
+    "chiken-roll": {
+      "title": "Tavuklu Roll",
+      "description": "Füme tavuk göğsü, domates, biber, baharatlı sos, pirinç, nori, dışında beyaz susam"
+    },
+    "four-cheese": {
+      "title": "Dört Peynir Pizza",
+      "description": "Dor bleu peyniri, feta peyniri, cheddar peyniri, mozzarella peyniri, krema"
+    },
+    "friyed-chicken-roll": {
+      "title": "Kızarmış Tavuk Roll",
+      "description": "Kızarmış tavuk, salatalık, krem peynir, pirinç, tatlı chili sos"
+    },
+    "grilled-salmon-bowl": {
+      "title": "Izgara Somon Bowl",
+      "description": "Pekin lahanası, turp, taze salatalık, kiraz domates, somon, ayçiçek yağı, karabiber sos, pirinç"
+    },
+    "hawaiian": {
+      "title": "Hawaiian Pizza",
+      "description": "Tavuk göğsü, ananas, mozzarella peyniri, pizza sosu"
+    },
+    "kappa-maki": {
+      "title": "Kappa Maki",
+      "description": "Salatalık, susam, pirinç, nori"
+    },
+    "maki-with-avocado": {
+      "title": "Avokadolu Maki",
+      "description": "Avokado, susam, pirinç, nori, susam sosu"
+    },
+    "maki-with-avocado-and-salmon": {
+      "title": "Avokado Somonlu Maki",
+      "description": "Avokado, somon, susam, pirinç, nori"
+    },
+    "maki-with-shrimp": {
+      "title": "Karidesli Maki",
+      "description": "Karides, krem peynir, pirinç, nori"
+    },
+    "margarita": {
+      "title": "Margarita Pizza",
+      "description": "Mozzarella peyniri, domates sosu, otlar"
+    },
+    "mars-tuna-salmon-roll": {
+      "title": "Mars Ton-Somon Roll",
+      "description": "Hafif tuzlu somon, imitasyon yengeç eti, krem peynir, baharatlı sos, Masago havyarı, nori, ton balığı talaşlarında pirinç"
+    },
+    "pepperoni": {
+      "title": "Pepperoni Pizza",
+      "description": "Pepperoni sosis, mozzarella peyniri, domates sosu"
+    },
+    "philadelphia": {
+      "title": "Philadelphia",
+      "description": "Somon, krem peynir, pirinç, nori"
+    },
+    "philadelphia-inside": {
+      "title": "Philadelphia İç",
+      "description": "Hafif tuzlu somon, krem peynir, yeşil soğan, pirinç, nori"
+    },
+    "philadelphia-lux": {
+      "title": "Philadelphia Lux",
+      "description": "Hafif tuzlu somon, masago havyarı, salatalık, krem peynir, pirinç, nori"
+    },
+    "philadelphia-lux-with-avocado": {
+      "title": "Avokadolu Philadelphia Lux",
+      "description": "Hafif tuzlu somon, masago havyarı, avokado, krem peynir, pirinç, nori"
+    },
+    "philadelphia-lux-with-avokado": {
+      "title": "Avokadolu Philadelphia Lux",
+      "description": "Somon, tobiko havyarı, avokado, krem peynir, pirinç, nori"
+    },
+    "philadelphia-tempura": {
+      "title": "Philadelphia Tempura",
+      "description": "Hafif tuzlu somon, krem peynir, pirinç, nori, Panko galeta unu ile"
+    },
+    "philadelphia-with-caviar": {
+      "title": "Havyarlı Philadelphia",
+      "description": "Hafif tuzlu somon, krem peynir, somon havyarı, pirinç, nori"
+    },
+    "philadelphia-with-cucumber": {
+      "title": "Salatalıklı Philadelphia",
+      "description": "Somon, krem peynir, salatalık, pirinç, nori"
+    },
+    "ramen-lite": {
+      "title": "Ramen Lite",
+      "description": "Tavuk çorbası, tavuk budu, ramen eriştesi, havuç, ıspanak, poşe yumurta, yeşil soğan"
+    },
+    "roll-with-eel": {
+      "title": "Yılan Balığı Roll",
+      "description": "Yılan balığı, krem peynir, takuan, unagi sos, susam, pirinç, nori"
+    },
+    "roll-with-shrimp-and-cucumber": {
+      "title": "Karides Salatalık Roll",
+      "description": "Karides, Masago havyarı, krem peynir, salatalık, pirinç, nori"
+    },
+    "roll-with-teriyaki-salmon": {
+      "title": "Teriyaki Somonlu Roll",
+      "description": "Teriyaki somon, krem peynir, salatalık, susam, pirinç, nori"
+    },
+    "roll-with-turkey": {
+      "title": "Hindili Roll",
+      "description": "Hindi, krem peynir, salatalık, susam, pirinç, nori"
+    },
+    "salmon": {
+      "title": "Somonlu Wok",
+      "description": "Havuç, hafif tuzlu somon, biber, Pekin lahanası, yeşil soğan, kişniş, beyaz susam, Wok baharatı, buğday eriştesi, sarımsak-zencefil yağı"
+    },
+    "salmon-bowl": {
+      "title": "Somon Bowl",
+      "description": "Hafif tuzlu somon, Masago havyarlı krema soslu pirinç, avokado, taze salatalık, konserve mısır, zencefil, susam sosu, susam ve nori talaşları ile süslenmiş"
+    },
+    "salmon-cucumber-cream": {
+      "title": "Somon-Salatalık-Krema",
+      "description": "Hafif tuzlu somon, krem peynir, taze salatalık, pirinç, nori, Panko galeta unu ile"
+    },
+    "seaweed-salad": {
+      "title": "Deniz Yosunu Salata",
+      "description": "Deniz yosunu, susam sosu"
+    },
+    "shrimp": {
+      "title": "Karidesli Wok",
+      "description": "Karides, havuç, biber, Pekin lahanası, yeşil soğan, kişniş, beyaz susam, Wok baharatı, udon eriştesi, sarımsak-zencefil yağı"
+    },
+    "shrimp-bowl": {
+      "title": "Karides Bowl",
+      "description": "Pekin lahanası, taze salatalık, kiraz domates, tavuk yumurtası, kişniş, karides, ayçiçek yağı, chili sos"
+    },
+    "siake-maki": {
+      "title": "Sake Maki",
+      "description": "Somon, pirinç, nori"
+    },
+    "tempura-chiken": {
+      "title": "Tempura Tavuk",
+      "description": "Tavuk göğsü, krem peynir, domates, kızarmış soğan, Unagi sos, pirinç, nori, Panko galeta unu ile"
+    },
+    "tempura-with-salted-cornishon": {
+      "title": "Tuzlu Kornişonlu Tempura",
+      "description": "Hafif tuzlu somon, krem peynir, kornişon, pirinç, nori, Panko galeta unu ile"
+    },
+    "tom-yum": {
+      "title": "Tom Yum",
+      "description": "Tom-Yum çorbası, taze mantar, karides, kiraz domates, midye, kalamar, kişniş, pirinç"
+    },
+    "tuna-tempura": {
+      "title": "Ton Balığı Tempura",
+      "description": "Ton balığı, krem peynir, baharatlı sos, pirinç, nori, Panko galeta unu"
+    },
+    "vegetables": {
+      "title": "Sebzeli Wok",
+      "description": "Havuç, biber, Pekin lahanası, yeşil soğan, kişniş, beyaz susam, Wok baharatı, udon eriştesi, sarımsak-zencefil yağı"
+    },
+    "vegetables-roll": {
+      "title": "Sebzeli Roll",
+      "description": "Taze salatalık, yeşil soğan, biber, pirinç, nori"
+    },
+    "vegetables-roll-with-ginger": {
+      "title": "Zencefilli Sebze Roll",
+      "description": "Taze salatalık, yeşil soğan, biber, zencefil, pirinç, nori"
+    },
+    "warm-salad-with-eggplant": {
+      "title": "Patlıcanlı Sıcak Salata",
+      "description": "Patlıcan, domates, teriyaki sos, tatlı chili sos, kişniş, susam"
+    }
+  },
+  "uk": {
+    "baked-eel-roll": {
+      "title": "Запечений рол з вугрем",
+      "description": "Ніжний вугор, свіжий огірок, рис, норі"
+    },
+    "baked-roll-with-crab": {
+      "title": "Запечений рол з крабом",
+      "description": "Крабове м'ясо, рис, норі"
+    },
+    "baked-shrimp-roll": {
+      "title": "Запечений рол з креветками",
+      "description": "Соковиті креветки, вершковий сир, рис, норі"
+    },
+    "baked-tuna-roll": {
+      "title": "Запечений рол з тунцем",
+      "description": "Тунець, вершковий сир, свіжий огірок, рис, норі, у стружці тунця"
+    },
+    "baked-with-salmon": {
+      "title": "Запечений з лососем",
+      "description": "Слабосолений лосось, рис, норі"
+    },
+    "black-matters": {
+      "title": "Блек Меттерс",
+      "description": "Слабосолений лосось, креветки, крабове м'ясо, вершковий сир, ікра тобіко, рис, норі"
+    },
+    "caesar-salad-with-chicken": {
+      "title": "Салат Цезар з курятиною",
+      "description": "Маринована курятина, салат романо, помідори черрі, куряче яйце, соус цезар, грінки"
+    },
+    "caesar-salad-with-salmon": {
+      "title": "Салат Цезар з лососем",
+      "description": "Лосось, салат романо, помідори черрі, куряче яйце, соус цезар, грінки"
+    },
+    "caesar-salad-with-shrimps": {
+      "title": "Салат Цезар з креветками",
+      "description": "Креветки, салат романо, помідори черрі, куряче яйце, соус цезар, грінки"
+    },
+    "california": {
+      "title": "Каліфорнія",
+      "description": "Ікра тобіко, крабове м'ясо, огірок, вершковий сир, рис, норі"
+    },
+    "california-lux": {
+      "title": "Каліфорнія люкс",
+      "description": "Ікра масаго, креветки, вершковий сир, огірок, рис, норі"
+    },
+    "california-premium": {
+      "title": "Каліфорнія преміум",
+      "description": "Слабосолений лосось, вершковий сир, ікра масаго, авокадо, рис, норі"
+    },
+    "cheesy-chicken": {
+      "title": "Сирна курятина",
+      "description": "Куряче філе, помідори, сирний соус, сир моцарела"
+    },
+    "chicken": {
+      "title": "Курятина",
+      "description": "Курятина, морква, болгарський перець, пекінська капуста, зелена цибуля, кінза, білий кунжут, приправа вок, пшеничні локшини, часниково-імбирна олія"
+    },
+    "chicken-bowl": {
+      "title": "Боул з курятиною",
+      "description": "Курятина в соусі терікі, рис у сирному соусі, помідори черрі, свіжий огірок, руккола, прикрашено кунжутом і стружкою норі"
+    },
+    "chicken-ramen": {
+      "title": "Курячий рамен",
+      "description": "Бульйон рамен, локшини удон, кабачок, шпинат, зелена цибуля, яйце пашот, імбир, морква, квасоля, курячі стегенця"
+    },
+    "chiken-roll": {
+      "title": "Рол з курятиною",
+      "description": "Копчене куряче філе, помідор, болгарський перець, гострий соус, рис, норі, зверху білий кунжут"
+    },
+    "four-cheese": {
+      "title": "Чотири сири",
+      "description": "Сир дор блю, фета, чеддер, моцарела, вершки"
+    },
+    "friyed-chicken-roll": {
+      "title": "Рол зі смаженою курятиною",
+      "description": "Смажена курятина, огірок, вершковий сир, рис, солодкий чилі соус"
+    },
+    "grilled-salmon-bowl": {
+      "title": "Боул з грильованим лососем",
+      "description": "Пекінська капуста, редиска, свіжий огірок, помідори черрі, лосось, соняшникова олія, соус з чорним перцем, рис"
+    },
+    "hawaiian": {
+      "title": "Гавайська",
+      "description": "Куряче філе, ананас, сир моцарела, піца соус"
+    },
+    "kappa-maki": {
+      "title": "Каппа макі",
+      "description": "Огірок, кунжут, рис, норі"
+    },
+    "maki-with-avocado": {
+      "title": "Макі з авокадо",
+      "description": "Авокадо, кунжут, рис, норі, кунжутний соус"
+    },
+    "maki-with-avocado-and-salmon": {
+      "title": "Макі з авокадо і лососем",
+      "description": "Авокадо, лосось, кунжут, рис, норі"
+    },
+    "maki-with-shrimp": {
+      "title": "Макі з креветками",
+      "description": "Креветки, вершковий сир, рис, норі"
+    },
+    "margarita": {
+      "title": "Маргарита",
+      "description": "Сир моцарела, томатний соус, зелень"
+    },
+    "mars-tuna-salmon-roll": {
+      "title": "Рол Марс тунець-лосось",
+      "description": "Слабосолений лосось, крабове м'ясо, вершковий сир, гострий соус, ікра масаго, норі, рис у стружці тунця"
+    },
+    "pepperoni": {
+      "title": "Пепероні",
+      "description": "Ковбаса пепероні, сир моцарела, томатний соус"
+    },
+    "philadelphia": {
+      "title": "Філадельфія",
+      "description": "Лосось, вершковий сир, рис, норі"
+    },
+    "philadelphia-inside": {
+      "title": "Філадельфія всередині",
+      "description": "Слабосолений лосось, вершковий сир, зелена цибуля, рис, норі"
+    },
+    "philadelphia-lux": {
+      "title": "Філадельфія люкс",
+      "description": "Слабосолений лосось, ікра масаго, огірок, вершковий сир, рис, норі"
+    },
+    "philadelphia-lux-with-avocado": {
+      "title": "Філадельфія люкс з авокадо",
+      "description": "Слабосолений лосось, ікра масаго, авокадо, вершковий сир, рис, норі"
+    },
+    "philadelphia-lux-with-avokado": {
+      "title": "Філадельфія люкс з авокадо",
+      "description": "Лосось, ікра тобіко, авокадо, вершковий сир, рис, норі"
+    },
+    "philadelphia-tempura": {
+      "title": "Філадельфія темпура",
+      "description": "Слабосолений лосось, вершковий сир, рис, норі, у панірувальних сухарях панко"
+    },
+    "philadelphia-with-caviar": {
+      "title": "Філадельфія з ікрою",
+      "description": "Слабосолений лосось, вершковий сир, лососева ікра, рис, норі"
+    },
+    "philadelphia-with-cucumber": {
+      "title": "Філадельфія з огірком",
+      "description": "Лосось, вершковий сир, огірок, рис, норі"
+    },
+    "ramen-lite": {
+      "title": "Рамен лайт",
+      "description": "Курячий бульйон, курячі стегенця, локшини рамен, морква, шпинат, яйце пашот, зелена цибуля"
+    },
+    "roll-with-eel": {
+      "title": "Рол з вугрем",
+      "description": "Вугор, вершковий сир, такуан, соус унагі, кунжут, рис, норі"
+    },
+    "roll-with-shrimp-and-cucumber": {
+      "title": "Рол з креветками і огірком",
+      "description": "Креветки, ікра масаго, вершковий сир, огірок, рис, норі"
+    },
+    "roll-with-teriyaki-salmon": {
+      "title": "Рол з лососем терікі",
+      "description": "Лосось терікі, вершковий сир, огірок, кунжут, рис, норі"
+    },
+    "roll-with-turkey": {
+      "title": "Рол з індичкою",
+      "description": "Індичка, вершковий сир, огірок, кунжут, рис, норі"
+    },
+    "salmon": {
+      "title": "Лосось",
+      "description": "Морква, слабосолений лосось, болгарський перець, пекінська капуста, зелена цибуля, кінза, білий кунжут, приправа вок, пшеничні локшини, часниково-імбирна олія"
+    },
+    "salmon-bowl": {
+      "title": "Боул з лососем",
+      "description": "Слабосолений лосось, рис у вершковому соусі з ікрою масаго, авокадо, свіжий огірок, консервована кукурудза, імбир, кунжутний соус, прикрашено кунжутом і стружкою норі"
+    },
+    "salmon-cucumber-cream": {
+      "title": "Лосось-Огірок-Крем",
+      "description": "Слабосолений лосось, вершковий сир, свіжий огірок, рис, норі, у панірувальних сухарях панко"
+    },
+    "seaweed-salad": {
+      "title": "Салат з морських водоростей",
+      "description": "Морські водорості, кунжутна заправка"
+    },
+    "shrimp": {
+      "title": "Креветки",
+      "description": "Креветки, морква, болгарський перець, пекінська капуста, зелена цибуля, кінза, білий кунжут, приправа вок, локшини удон, часниково-імбирна олія"
+    },
+    "shrimp-bowl": {
+      "title": "Боул з креветками",
+      "description": "Пекінська капуста, свіжий огірок, помідори черрі, куряче яйце, кінза, креветки, соняшникова олія, соус чилі"
+    },
+    "siake-maki": {
+      "title": "Сяке макі",
+      "description": "Лосось, рис, норі"
+    },
+    "tempura-chiken": {
+      "title": "Темпура курятина",
+      "description": "Куряче філе, вершковий сир, помідор, смажена цибуля, соус унагі, рис, норі, у панірувальних сухарях панко"
+    },
+    "tempura-with-salted-cornishon": {
+      "title": "Темпура з солоними корнішонами",
+      "description": "Слабосолений лосось, вершковий сир, корнішони, рис, норі, у панірувальних сухарях панко"
+    },
+    "tom-yum": {
+      "title": "Том-ям",
+      "description": "Бульйон том-ям, свіжі гриби, креветки, помідори черрі, мідії, кальмари, кінза, рис"
+    },
+    "tuna-tempura": {
+      "title": "Тунець темпура",
+      "description": "Тунець, вершковий сир, гострий соус, рис, норі, панірувальні сухарі панко"
+    },
+    "vegetables": {
+      "title": "Овочі",
+      "description": "Морква, болгарський перець, пекінська капуста, зелена цибуля, кінза, білий кунжут, приправа вок, локшини удон, часниково-імбирна олія"
+    },
+    "vegetables-roll": {
+      "title": "Овочевий рол",
+      "description": "Свіжий огірок, зелена цибуля, болгарський перець, рис, норі"
+    },
+    "vegetables-roll-with-ginger": {
+      "title": "Овочевий рол з імбиром",
+      "description": "Свіжий огірок, зелена цибуля, болгарський перець, імбир, рис, норі"
+    },
+    "warm-salad-with-eggplant": {
+      "title": "Теплий салат з баклажанами",
+      "description": "Баклажани, помідори, соус терікі, солодкий соус чилі, кінза, кунжут"
+    }
+  },
+  "de": {
+    "baked-eel-roll": {
+      "title": "Gebackene Aal-Rolle",
+      "description": "Aal, frische Gurke, Reis, Nori"
+    },
+    "baked-roll-with-crab": {
+      "title": "Gebackene Rolle mit Krabbe",
+      "description": "Krabben-Imitat, Reis, Nori"
+    },
+    "baked-shrimp-roll": {
+      "title": "Gebackene Garnelen-Rolle",
+      "description": "Garnelen, Frischkäse, Reis, Nori"
+    },
+    "baked-tuna-roll": {
+      "title": "Gebackene Thunfisch-Rolle",
+      "description": "Thunfisch, Frischkäse, frische Gurke, Reis, Nori, in Thunfisch-Spänen"
+    },
+    "baked-with-salmon": {
+      "title": "Gebacken mit Lachs",
+      "description": "Leicht gesalzener Lachs, Reis, Nori"
+    },
+    "black-matters": {
+      "title": "Black Matters",
+      "description": "Leicht gesalzener Lachs, Garnelen, Krabben-Imitat, Frischkäse, Tobiko-Kaviar, Reis, Nori"
+    },
+    "caesar-salad-with-chicken": {
+      "title": "Caesar-Salat mit Hähnchen",
+      "description": "Mariniertes Hähnchen, Römersalat, Kirschtomaten, Hühnerei, Caesar-Sauce, Croutons"
+    },
+    "caesar-salad-with-salmon": {
+      "title": "Caesar-Salat mit Lachs",
+      "description": "Lachs, Römersalat, Kirschtomaten, Hühnerei, Caesar-Sauce, Croutons"
+    },
+    "caesar-salad-with-shrimps": {
+      "title": "Caesar-Salat mit Garnelen",
+      "description": "Garnelen, Römersalat, Kirschtomaten, Hühnerei, Caesar-Sauce, Croutons"
+    },
+    "california": {
+      "title": "California",
+      "description": "Tobiko-Kaviar, Krabben-Imitat, Gurke, Frischkäse, Reis, Nori"
+    },
+    "california-lux": {
+      "title": "California Lux",
+      "description": "Masago-Rogen, Garnelen, Frischkäse, Gurke, Reis, Nori"
+    },
+    "california-premium": {
+      "title": "California Premium",
+      "description": "Leicht gesalzener Lachs, Frischkäse, Masago-Kaviar, Avocado, Reis, Nori"
+    },
+    "cheesy-chicken": {
+      "title": "Käsiges Hähnchen",
+      "description": "Hähnchenbrust, Tomaten, Käsesauce, Mozzarella"
+    },
+    "chicken": {
+      "title": "Hähnchen",
+      "description": "Hähnchen, Karotten, Paprika, Chinakohl, Frühlingszwiebeln, Koriander, weißer Sesam, Wok-Würzung, Weizennudeln, Knoblauch-Ingwer-Öl"
+    },
+    "chicken-bowl": {
+      "title": "Hähnchen-Bowl",
+      "description": "Hähnchen in Teriyaki-Sauce, Reis in Käsesauce, Kirschtomaten, frische Gurke, Rucola, garniert mit Sesam und Nori-Spänen"
+    },
+    "chicken-ramen": {
+      "title": "Hähnchen-Ramen",
+      "description": "Ramen-Brühe, Udon-Nudeln, Zucchini, Spinat, Frühlingszwiebeln, pochiertes Ei, Ingwer, Karotten, Bohnen, Hähnchenschenkel"
+    },
+    "chiken-roll": {
+      "title": "Hähnchen-Rolle",
+      "description": "Geräucherte Hähnchenbrust, Tomate, Paprika, scharfe Sauce, Reis, Nori, außen weißer Sesam"
+    },
+    "four-cheese": {
+      "title": "Vier-Käse",
+      "description": "Blauschimmelkäse, Feta, Cheddar, Mozzarella, Sahne"
+    },
+    "friyed-chicken-roll": {
+      "title": "Frittierte Hähnchen-Rolle",
+      "description": "Frittiertes Hähnchen, Gurke, Frischkäse, Reis, süße Chili-Sauce"
+    },
+    "grilled-salmon-bowl": {
+      "title": "Gegrillte Lachs-Bowl",
+      "description": "Chinakohl, Radieschen, frische Gurke, Kirschtomaten, Lachs, Sonnenblumenöl, schwarze Pfeffer-Sauce, Reis"
+    },
+    "hawaiian": {
+      "title": "Hawaiian",
+      "description": "Hähnchenbrust, Ananas, Mozzarella, Pizzasauce"
+    },
+    "kappa-maki": {
+      "title": "Kappa-Maki",
+      "description": "Gurke, Sesam, Reis, Nori"
+    },
+    "maki-with-avocado": {
+      "title": "Maki mit Avocado",
+      "description": "Avocado, Sesam, Reis, Nori, Sesam-Sauce"
+    },
+    "maki-with-avocado-and-salmon": {
+      "title": "Maki mit Avocado und Lachs",
+      "description": "Avocado, Lachs, Sesam, Reis, Nori"
+    },
+    "maki-with-shrimp": {
+      "title": "Maki mit Garnelen",
+      "description": "Garnelen, Frischkäse, Reis, Nori"
+    },
+    "margarita": {
+      "title": "Margherita",
+      "description": "Mozzarella, Tomatensauce, Kräuter"
+    },
+    "mars-tuna-salmon-roll": {
+      "title": "Mars Thunfisch-Lachs-Rolle",
+      "description": "Leicht gesalzener Lachs, Krabben-Imitat, Frischkäse, scharfe Sauce, Masago-Kaviar, Nori, Reis in Thunfisch-Spänen"
+    },
+    "pepperoni": {
+      "title": "Pepperoni",
+      "description": "Pepperoni-Wurst, Mozzarella, Tomatensauce"
+    },
+    "philadelphia": {
+      "title": "Philadelphia",
+      "description": "Lachs, Frischkäse, Reis, Nori"
+    },
+    "philadelphia-inside": {
+      "title": "Philadelphia Inside",
+      "description": "Leicht gesalzener Lachs, Frischkäse, Frühlingszwiebeln, Reis, Nori"
+    },
+    "philadelphia-lux": {
+      "title": "Philadelphia Lux",
+      "description": "Leicht gesalzener Lachs, Masago-Rogen, Gurke, Frischkäse, Reis, Nori"
+    },
+    "philadelphia-lux-with-avocado": {
+      "title": "Philadelphia Lux mit Avocado",
+      "description": "Leicht gesalzener Lachs, Masago-Rogen, Avocado, Frischkäse, Reis, Nori"
+    },
+    "philadelphia-lux-with-avokado": {
+      "title": "Philadelphia Lux mit Avocado",
+      "description": "Lachs, Tobiko-Kaviar, Avocado, Frischkäse, Reis, Nori"
+    },
+    "philadelphia-tempura": {
+      "title": "Philadelphia Tempura",
+      "description": "Leicht gesalzener Lachs, Frischkäse, Reis, Nori, in Panko-Panade"
+    },
+    "philadelphia-with-caviar": {
+      "title": "Philadelphia mit Kaviar",
+      "description": "Leicht gesalzener Lachs, Frischkäse, Lachskaviar, Reis, Nori"
+    },
+    "philadelphia-with-cucumber": {
+      "title": "Philadelphia mit Gurke",
+      "description": "Lachs, Frischkäse, Gurke, Reis, Nori"
+    },
+    "ramen-lite": {
+      "title": "Ramen Light",
+      "description": "Hühnerbrühe, Hähnchenschenkel, Ramen-Nudeln, Karotten, Spinat, pochiertes Ei, Frühlingszwiebeln"
+    },
+    "roll-with-eel": {
+      "title": "Rolle mit Aal",
+      "description": "Aal, Frischkäse, Takuan, Unagi-Sauce, Sesam, Reis, Nori"
+    },
+    "roll-with-shrimp-and-cucumber": {
+      "title": "Rolle mit Garnelen und Gurke",
+      "description": "Garnelen, Masago-Rogen, Frischkäse, Gurke, Reis, Nori"
+    },
+    "roll-with-teriyaki-salmon": {
+      "title": "Rolle mit Teriyaki-Lachs",
+      "description": "Teriyaki-Lachs, Frischkäse, Gurke, Sesam, Reis, Nori"
+    },
+    "roll-with-turkey": {
+      "title": "Rolle mit Pute",
+      "description": "Pute, Frischkäse, Gurke, Sesam, Reis, Nori"
+    },
+    "salmon": {
+      "title": "Lachs",
+      "description": "Karotten, leicht gesalzener Lachs, Paprika, Chinakohl, Frühlingszwiebeln, Koriander, weißer Sesam, Wok-Würzung, Weizennudeln, Knoblauch-Ingwer-Öl"
+    },
+    "salmon-bowl": {
+      "title": "Lachs-Bowl",
+      "description": "Leicht gesalzener Lachs, Reis in Sahnesauce mit Masago-Kaviar, Avocado, frische Gurke, Mais, Ingwer, Sesam-Sauce, garniert mit Sesam und Nori-Spänen"
+    },
+    "salmon-cucumber-cream": {
+      "title": "Lachs-Gurke-Sahne",
+      "description": "Leicht gesalzener Lachs, Frischkäse, frische Gurke, Reis, Nori, in Panko-Panade"
+    },
+    "seaweed-salad": {
+      "title": "Algen-Salat",
+      "description": "Algen, Sesam-Dressing"
+    },
+    "shrimp": {
+      "title": "Garnelen",
+      "description": "Garnelen, Karotten, Paprika, Chinakohl, Frühlingszwiebeln, Koriander, weißer Sesam, Wok-Würzung, Udon-Nudeln, Knoblauch-Ingwer-Öl"
+    },
+    "shrimp-bowl": {
+      "title": "Garnelen-Bowl",
+      "description": "Chinakohl, frische Gurke, Kirschtomaten, Hühnerei, Koriander, Garnelen, Sonnenblumenöl, Chili-Sauce"
+    },
+    "siake-maki": {
+      "title": "Sake-Maki",
+      "description": "Lachs, Reis, Nori"
+    },
+    "tempura-chiken": {
+      "title": "Tempura-Hähnchen",
+      "description": "Hähnchenbrust, Frischkäse, Tomate, frittierte Zwiebeln, Unagi-Sauce, Reis, Nori, in Panko-Panade"
+    },
+    "tempura-with-salted-cornishon": {
+      "title": "Tempura mit Salzgurken",
+      "description": "Leicht gesalzener Lachs, Frischkäse, Gewürzgurken, Reis, Nori, in Panko-Panade"
+    },
+    "tom-yum": {
+      "title": "Tom Yum",
+      "description": "Tom-Yam-Brühe, frische Pilze, Garnelen, Kirschtomaten, Muscheln, Tintenfisch, Koriander, Reis"
+    },
+    "tuna-tempura": {
+      "title": "Thunfisch-Tempura",
+      "description": "Thunfisch, Frischkäse, scharfe Sauce, Reis, Nori, Panko-Panade"
+    },
+    "vegetables": {
+      "title": "Gemüse",
+      "description": "Karotten, Paprika, Chinakohl, Frühlingszwiebeln, Koriander, weißer Sesam, Wok-Würzung, Udon-Nudeln, Knoblauch-Ingwer-Öl"
+    },
+    "vegetables-roll": {
+      "title": "Gemüse-Rolle",
+      "description": "Frische Gurke, Frühlingszwiebeln, Paprika, Reis, Nori"
+    },
+    "vegetables-roll-with-ginger": {
+      "title": "Gemüse-Rolle mit Ingwer",
+      "description": "Frische Gurke, Frühlingszwiebeln, Paprika, Ingwer, Reis, Nori"
+    },
+    "warm-salad-with-eggplant": {
+      "title": "Warmer Salat mit Aubergine",
+      "description": "Aubergine, Tomaten, Teriyaki-Sauce, süße Chili-Sauce, Koriander, Sesam"
+    }
+  }
+}
